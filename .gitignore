@@ -1,22 +1,13 @@
-
-# Каталоги сборки
 build*/
 debug/
 release/
-
-# Исполняемые файлы
 *.exe
 *.o
 *.obj
 *.dll
-
-# Файлы Qt Creator
 *.user
 *.user.*
-
-# Временные файлы
 *.log
 *.tmp
-
-# Временные файлы Visual Studio
 .vs/
+data/
